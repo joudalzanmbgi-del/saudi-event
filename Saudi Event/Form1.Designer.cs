@@ -1,0 +1,146 @@
+﻿namespace Saudi_Event
+{
+    partial class Form1
+    {
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
+            button1 = new Button();
+            button2 = new Button();
+            button3 = new Button();
+            pictureBox1 = new PictureBox();
+            button4 = new Button();
+            label1 = new Label();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            SuspendLayout();
+            // 
+            // button1
+            // 
+            button1.BackColor = Color.SkyBlue;
+            button1.Font = new Font("Times New Roman", 9F, FontStyle.Bold);
+            button1.Location = new Point(110, 414);
+            button1.Name = "button1";
+            button1.Size = new Size(273, 55);
+            button1.TabIndex = 0;
+            button1.Text = "View Attendees";
+            button1.UseVisualStyleBackColor = false;
+            button1.UseWaitCursor = true;
+            button1.Click += button1_Click_1;
+            // 
+            // button2
+            // 
+            button2.BackColor = Color.LightCoral;
+            button2.Font = new Font("Times New Roman", 9F, FontStyle.Bold);
+            button2.Location = new Point(110, 320);
+            button2.Name = "button2";
+            button2.Size = new Size(273, 55);
+            button2.TabIndex = 1;
+            button2.Text = "Add Attendee";
+            button2.UseVisualStyleBackColor = false;
+            button2.UseWaitCursor = true;
+            button2.Click += button2_Click;
+            // 
+            // button3
+            // 
+            button3.BackColor = Color.Khaki;
+            button3.Font = new Font("Times New Roman", 9F, FontStyle.Bold);
+            button3.Location = new Point(110, 507);
+            button3.Name = "button3";
+            button3.Size = new Size(273, 55);
+            button3.TabIndex = 2;
+            button3.Text = "Edit / Delete";
+            button3.UseVisualStyleBackColor = false;
+            button3.UseWaitCursor = true;
+            button3.Click += button3_Click;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(32, 28);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(448, 250);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 3;
+            pictureBox1.TabStop = false;
+            pictureBox1.UseWaitCursor = true;
+            pictureBox1.Click += pictureBox1_Click_1;
+            // 
+            // button4
+            // 
+            button4.BackColor = Color.LightGreen;
+            button4.Font = new Font("Times New Roman", 9F, FontStyle.Bold);
+            button4.Location = new Point(110, 597);
+            button4.Name = "button4";
+            button4.Size = new Size(273, 55);
+            button4.TabIndex = 4;
+            button4.Text = "Events";
+            button4.UseVisualStyleBackColor = false;
+            button4.UseWaitCursor = true;
+            button4.Click += button4_Click;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(346, 149);
+            label1.Name = "label1";
+            label1.Size = new Size(86, 20);
+            label1.TabIndex = 5;
+            label1.Text = "Saudi Event";
+            label1.UseWaitCursor = true;
+            // 
+            // Form1
+            // 
+            AutoScaleMode = AutoScaleMode.None;
+            ClientSize = new Size(492, 688);
+            Controls.Add(label1);
+            Controls.Add(button4);
+            Controls.Add(pictureBox1);
+            Controls.Add(button3);
+            Controls.Add(button2);
+            Controls.Add(button1);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            ImeMode = ImeMode.On;
+            MdiChildrenMinimizedAnchorBottom = false;
+            Name = "Form1";
+            StartPosition = FormStartPosition.CenterScreen;
+            UseWaitCursor = true;
+            Load += Form1_Load;
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Button button1;
+        private Button button2;
+        private Button button3;
+        private PictureBox pictureBox1;
+        private Button button4;
+        private Label label1;
+    }
+}

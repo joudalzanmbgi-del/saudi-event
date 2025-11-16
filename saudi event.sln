@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Saudi Event", "Saudi Event\Saudi Event.csproj", "{5FC8601F-04FA-4920-8187-A5F33E2D33EE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5FC8601F-04FA-4920-8187-A5F33E2D33EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5FC8601F-04FA-4920-8187-A5F33E2D33EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5FC8601F-04FA-4920-8187-A5F33E2D33EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5FC8601F-04FA-4920-8187-A5F33E2D33EE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {649FF679-D886-4D21-929D-8C3D98E8EC83}
+	EndGlobalSection
+EndGlobal
